@@ -128,10 +128,18 @@
   #- DOMAIN,integrate.api.nvidia.com
 
   #APN
-  - DOMAIN,identity.apple.com
-  - DOMAIN-SUFFIX,akadns.net
   - DOMAIN-SUFFIX,push.apple.com
-  - DOMAIN-KEYWORD,apple.com.edgekey.net
+  - DOMAIN-SUFFIX,push-apple.com.akadns.net
+  - DOMAIN-SUFFIX,courier-push-apple.com.akadns.net
+  - DOMAIN-SUFFIX,courier-sandbox-push-apple.com.akadns.net
+  - DOMAIN-SUFFIX,courier-push-applecom.akadns.net
+  - DOMAIN-SUFFIX,courier-sandbox-push-applecom.akadns.net
+  - DOMAIN,gateway.push-apple.com.akadns.net
+  - DOMAIN,init-p01st.push.apple.com.edgesuite.net
+
+  # 可选：iMessage / FaceTime / MDM 初始化（不用可删）
+  - DOMAIN,init-p01md.apple.com
+  - DOMAIN,init-p01md.apple.com.edgesuite.net
   - IP-CIDR,17.188.128.0/18,no-resolve
   - IP-CIDR,17.188.20.0/23,no-resolve
   - IP-CIDR,17.249.0.0/16,no-resolve
