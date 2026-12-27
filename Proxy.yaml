@@ -25,20 +25,20 @@
   #- DOMAIN-SUFFIX,18comic.vip
   #- DOMAIN-SUFFIX,nyahentai.com
   #- DOMAIN-SUFFIX,hembed.com
-  - DOMAIN-SUFFIX,up-timely.com
-  - DOMAIN-SUFFIX,sb-cd.com
-  - DOMAIN-SUFFIX,titz.top
-  - DOMAIN-SUFFIX,teknik.app
-  - DOMAIN-SUFFIX,jits.cc
-  - DOMAIN-SUFFIX,pengu.us
-  - DOMAIN-SUFFIX,stealthshop.cf
-  - DOMAIN-SUFFIX,jits.site
-  - DOMAIN-SUFFIX,nekoshop.cf
-  - DOMAIN-SUFFIX,quotanx.in
-  - DOMAIN-SUFFIX,tiny.cc
-  - DOMAIN-SUFFIX,jits.ga
-  - DOMAIN-SUFFIX,partyshop.xyz
-  - DOMAIN-SUFFIX,rebrand.ly
+  #- DOMAIN-SUFFIX,up-timely.com
+  #- DOMAIN-SUFFIX,sb-cd.com
+  #- DOMAIN-SUFFIX,titz.top
+  #- DOMAIN-SUFFIX,teknik.app
+  #- DOMAIN-SUFFIX,jits.cc
+  #- DOMAIN-SUFFIX,pengu.us
+  #- DOMAIN-SUFFIX,stealthshop.cf
+  #- DOMAIN-SUFFIX,jits.site
+  #- DOMAIN-SUFFIX,nekoshop.cf
+  #- DOMAIN-SUFFIX,quotanx.in
+  #- DOMAIN-SUFFIX,tiny.cc
+  #- DOMAIN-SUFFIX,jits.ga
+  #- DOMAIN-SUFFIX,partyshop.xyz
+  #- DOMAIN-SUFFIX,rebrand.ly
   #- DOMAIN-SUFFIX,rinuploads.org
   #- DOMAIN-SUFFIX,jdbstatic.com
   #- DOMAIN-SUFFIX,shortpixel.ai
@@ -55,7 +55,7 @@
   #- DOMAIN-SUFFIX,cloudfront.net
 
   #new bing
-  - DOMAIN-SUFFIX,bing.com
+  #- DOMAIN-SUFFIX,bing.com
 
   #connectivity test
   #- DOMAIN,captive.apple.com
@@ -73,10 +73,10 @@
   #- DOMAIN,login.playvalorant.com
   #- IP-CIDR,107.175.254.24/32
 
-  - DOMAIN-SUFFIX,bangumi.moe
-  - DOMAIN-SUFFIX,mikanani.me
+  #- DOMAIN-SUFFIX,bangumi.moe
+  #- DOMAIN-SUFFIX,mikanani.me
 
-  - DOMAIN-SUFFIX,ipleak.net
+  #- DOMAIN-SUFFIX,ipleak.net
 
   # league of legend official website
   #- DOMAIN-SUFFIX,leagueoflegends.com
@@ -91,38 +91,38 @@
   #- DOMAIN-SUFFIX,bt4gprx.com
   
   #astrbot
-  - DOMAIN-SUFFIX,soulter.top
-  - DOMAIN-SUFFIX,astrbot.app
+  #- DOMAIN-SUFFIX,soulter.top
+  #- DOMAIN-SUFFIX,astrbot.app
 
-  - DOMAIN,vless.query.dns.army
+  #- DOMAIN,vless.query.dns.army
 
   #Notion
-  - DOMAIN-SUFFIX,notion-static.com
-  - DOMAIN-SUFFIX,notion.com
-  - DOMAIN-SUFFIX,notion.new
-  - DOMAIN-SUFFIX,notion.site
-  - DOMAIN-SUFFIX,notion.so
-  - DOMAIN-SUFFIX,notionusercontent.com
+  #- DOMAIN-SUFFIX,notion-static.com
+  #- DOMAIN-SUFFIX,notion.com
+  #- DOMAIN-SUFFIX,notion.new
+  #- DOMAIN-SUFFIX,notion.site
+  #- DOMAIN-SUFFIX,notion.so
+  #- DOMAIN-SUFFIX,notionusercontent.com
   
   #tavily.com
-  - DOMAIN-SUFFIX,tavily.com
+  #- DOMAIN-SUFFIX,tavily.com
 
   #deepwiki
 
-  - DOMAIN-SUFFIX,deepwiki.com
+  #- DOMAIN-SUFFIX,deepwiki.com
 
   #unblockneteasemusic
-  - DOMAIN,music-api.gdstudio.xyz
+  #- DOMAIN,music-api.gdstudio.xyz
 
   # op.gg
-  - DOMAIN-SUFFIX,op.gg
-  - DOMAIN-SUFFIX,opgg-static.akamaized.net
+  #- DOMAIN-SUFFIX,op.gg
+  #- DOMAIN-SUFFIX,opgg-static.akamaized.net
 
   #apify
-  - DOMAIN-SUFFIX,apify.com
+  #- DOMAIN-SUFFIX,apify.com
 
   #brightdata
-  - DOMAIN-SUFFIX,brightdata.com
+  #- DOMAIN-SUFFIX,brightdata.com
 
   #NV nim api
   #- DOMAIN,integrate.api.nvidia.com
