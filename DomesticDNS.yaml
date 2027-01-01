@@ -3,8 +3,8 @@ payload:
   ##- DOMAIN-SUFFIX,msftconnecttest.com
   ##- DOMAIN-SUFFIX,msftncsi.com
   # WECHAT
-  #- DOMAIN-SUFFIX,qlogo.cn
-  #- DOMAIN-SUFFIX,qpic.cn
+  - DOMAIN-SUFFIX,cloudflare-ech.com
+  - DOMAIN-SUFFIX,ip.gs
   #- DOMAIN-SUFFIX,servicewechat.com
   #- DOMAIN-SUFFIX,tenpay.com
   #- DOMAIN-SUFFIX,wechat.com
